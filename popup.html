@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>ClipboardRoom</title>
+<style>
+body{font-family: Arial, Helvetica, sans-serif; padding:10px; width:320px}
+input, button{width:100%; padding:8px; margin:6px 0}
+.item{border:1px solid #ddd; padding:6px; margin:6px 0; border-radius:6px}
+.small{font-size:12px; color:#666}
+</style>
+</head>
+<body>
+<h3>ClipboardRoom (Prototype)</h3>
+<label>Server URL</label>
+<input id="serverUrl" value="ws://localhost:8080" />
+<label>Room ID</label>
+<input id="roomId" placeholder="room-id (e.g. team-123)" />
+<label>Passphrase (optional — improves privacy)</label>
+<input id="passphrase" placeholder="keep it secret" type="password" />
+<button id="joinBtn">Join Room</button>
+<hr />
+<button id="pushBtn" disabled>Push clipboard → room</button>
+<div id="status" class="small">Not connected</div>
+<h4>Room items</h4>
+<div id="items"></div>
+
+
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "ClipboardRoom",
+  "version": "0.1.0",
+  "description": "Share clipboard text with people in the same room(prototype)",
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "permissions": ["storage", "notifications", "clipboardWrite", "clipboardRead"],
+  "host_permissions": ["ws://localhost:8080/*", "wss://*/*"]
+}
